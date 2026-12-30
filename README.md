@@ -9,7 +9,7 @@ A desktop app that converts videos and images into ASCII art with real-time prev
 - Audio-synced playback & MP4 export with automatic audio muxing (`ffmpeg`)
 
 ## Download (Windows)
-Download `ASCII_WS.exe` from the [Releases](../../releases) page.
+Prebuilt ASCII_WS.exe is TBD (coming soon).
 
 ## Run from Source
 ```cmd
